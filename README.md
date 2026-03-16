@@ -9,16 +9,6 @@ Implement a visitor design pattern approach. You must show the different element
 
 
 
-## UML Class Diagram Description
-The following components are implemented:
-- **Furniture (Interface):** The Element interface defining `accept()`.
-- **Chair, Table, Sofa:** Concrete Elements implementing `Furniture`.
-- **ShippingVisitor (Interface):** The Visitor interface defining `visit()` for each furniture type.
-- **ShippingCostCalculator:** The Concrete Visitor implementing the specific shipping algorithms.
+## UML Class Diagram
+![alt text](image.png)
 
-
-
-## How to Run
-1. Ensure you have the Java JDK installed.
-2. Compile all files: `javac com/ecommerce/shipping/*.java`
-3. Run the client: `java com.ecommerce.shipping.ECommerceApp`
